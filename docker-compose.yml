@@ -1,0 +1,16 @@
+services:
+  backend:
+    build: ./backend
+    image: adelin1002/analyse-backend:latest
+    ports:
+      - "8000:8000"
+    environment:
+      - PYTHONUNBUFFERED=1
+
+  frontend:
+    build: ./frontend
+    image: adelin1002/analyse-frontend:latest
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend

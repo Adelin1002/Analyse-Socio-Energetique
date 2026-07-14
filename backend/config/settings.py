@@ -87,13 +87,13 @@ CORS_ALLOW_ALL_ORIGINS = True
 
 DATABASES = {
     'default': {
-             'ENGINE': 'django.db.backends.postgresql',
-             'NAME': 'analyse_db',
-             'USER': 'postgres',
-             'PASSWORD': '0891',
-             'HOST': 'localhost',
-             'PORT': '5433',
-         }
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'analyse_db',
+        'USER': 'postgres',
+        'PASSWORD': '0891',
+        'HOST': 'localhost',
+        'PORT': '5433',
+    }
 }
 
 
